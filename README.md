@@ -16,6 +16,10 @@ Run the unit tests with `npm test`. Run the code-quality checks with
 production build with `npm run build`.
 Apply formatting with `npm run format`.
 
+## Hosted app
+
+The public site is deployed to [PeopleDesk](https://sbawaniya.github.io/people-desk-rect/) from the `main` branch using GitHub Pages. The source repository remains private.
+
 ## Features
 
 - The employee directory loads from `https://dummyjson.com/users?limit=0`.
